@@ -11,4 +11,5 @@ Para a área do funcionário, é preciso registra-lo com o seguinte email:
 Agradeço a sua atenção.
 
 Atenciosamente,
+
 Dev's Legacy
